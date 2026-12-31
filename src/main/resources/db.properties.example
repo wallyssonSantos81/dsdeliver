@@ -1,0 +1,5 @@
+# Copie este arquivo para db.properties (na mesma pasta) e preencha com os dados do seu banco local.
+# O db.properties real fica fora do Git (ver .gitignore) — nunca versione credenciais.
+dburl=jdbc:postgresql://localhost:5432/<nome-do-banco>
+user=<usuario-do-banco>
+password=<senha-do-banco>

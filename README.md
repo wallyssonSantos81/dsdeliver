@@ -35,7 +35,7 @@ src/main/java/com/devsuperior/
     └── Product.java
 src/main/resources/
 ├── application.properties
-└── db.properties           # URL e credenciais do banco (ajustar localmente)
+└── db.properties.example   # modelo sem credenciais — copie para db.properties (ignorado pelo Git) e preencha localmente
 ```
 
 ## Como executar
@@ -44,7 +44,7 @@ Pré-requisitos:
 
 - Java 17 instalado;
 - Um banco PostgreSQL acessível, com as tabelas `tb_order`, `tb_order_product` e `tb_product` já criadas e populadas (o script de criação das tabelas não está neste repositório);
-- O arquivo `src/main/resources/db.properties` ajustado com a URL (`dburl`) e as credenciais do seu banco.
+- Criar o arquivo local `src/main/resources/db.properties` a partir do `db.properties.example` (na mesma pasta), preenchendo a URL (`dburl`) e as credenciais do seu banco — o `db.properties` é ignorado pelo Git e não deve ser versionado.
 
 Com isso configurado, execute a classe principal `com.devsuperior.dsdeliver.Program` pela sua IDE ou compile o projeto com o Maven Wrapper:
 

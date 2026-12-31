@@ -31,3 +31,9 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Credenciais locais ###
+db.properties
+**/db.properties
+application-local.properties
+**/application-local.properties
